@@ -1,3 +1,76 @@
+# Sorbet Helper Entities
+
+wip unfinished somewhat detailed documentation/summary of sorbet helper's entities
+
+bweh this is so much workkkk
+
+### Table of Contents
+* Entities
+  - [Strawberry (With Noded Return)](https://github.com/earthwise01/SorbetHelper/wiki/Entities#strawberry-with-noded-return)
+  - [Custom/Rainbow Lightbeam](https://github.com/earthwise01/SorbetHelper/wiki/_new#customrainbow-lightbeam)
+  - [Resizable Waterfall](https://github.com/earthwise01/SorbetHelper/wiki/_new#resizable-waterfall)
+  - [Dash and Touch Gate Blocks](https://github.com/earthwise01/SorbetHelper/wiki/_new#dash-and-touch-gate-blocks)
+  - [Custom Falling Block](https://github.com/earthwise01/SorbetHelper/wiki/_new#custom-falling-block)
+  - [Dash Falling Block](https://github.com/earthwise01/SorbetHelper/wiki/_new#dash-falling-block)
+  - Crumble On Flag Block
+  - Flag Toggled Killbox
+  - Kill Zone
+  - Displacement Depth Fixer
+  - Displacement Effect Blocker
+  - Displacement Effect Area
+* Controllers
+  * Return Bubble Controller
+  * Light Cover Controller
+  * Entity As Styleground Controller
+  * Styleground As Entity Controller
+  * Stylegrounds Above HUD Controller
+  * Winged Strawberry Direction Controller
+
+# Entities
+
+### Strawberry (With Noded Return)
+A strawberry that when grabbed, places the player into a bubble and moves them along the curve defined by its nodes.
+
+Can be winged and have seeds (by adding more nodes).<br>
+By default periodically emits a few bubble particles to visually indicate that it bubbles the player, but this can be toggled for legacy compatibility or personal preference. 
+
+> [!TIP]
+> if you'd rather the bubble just took madeline directly to her current spawn point instead of being more adjustable, try checking out [Lunatic Helper](https://gamebanana.com/mods/53692)'s strawberry with return instead!<br>
+> note that currently [More Lönn Plugins](https://gamebanana.com/tools/12000) is required for it to show up in Lönn
+
+### Custom/Rainbow Lightbeam
+A customizable lightbeam.
+
+Has the following base variables:
+* `Rotation` - The rotation of the lightbeam.
+* `Color` - The color of the lightbeam.
+* `Alpha` - The alpha of the lightbeam.
+* `Depth` - Determines what visual layer the lightbeam should be on, higher values mean farther behind in the scene. Does not affect the particles.
+* `Texture` - The texture of the lightbeam.
+* `No Particles` - Whether the lightbeam emits particles.
+* `Fade When Near` - Whether the lightbeam fades out when the player is close to it.
+* `Fade On Transition`- Whether the lightbeam fades out during screen transitions.
+* `Flag` - A session flag that needs to be set in order for the lightbeam to be activated. Leaving this empty causes the lightbeam to always be active.
+* `Invert Flag` - Inverts flag behavior so that the lightbeam will be active only when the flag is disabled, rather than when it is enabled.
+* `Flag Fade Time` - The time (in seconds) the lightbeam takes to fade in or out according to the flag.
+
+Uniquely also supports replacing the static color of the lightbeam with a rainbow gradient, by enabling the `Rainbow` checkbox.<br>
+By default this uses the same smooth gradient as rainbow spinners (including support for [Rainbow Spinner Color Controllers](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities#styleground-fade-controller)).<br>
+Enabling the `Use Custom Rainbow Colors` checkbox and reopening the settings menu allows for the gradient to be specified per-lightbeam, with all of the same options as color controllers have.
+
+### Resizable Waterfall
+A custom waterfall combining the resizability and visuals of big waterfalls with the water/tile interactions of small waterfalls.
+
+Has the following variables:
+* `Color` - The color of the waterfall.
+* `Lines` - Whether the waterfall should have the extra detail lines found in big waterfalls, disabling this will make the waterfall appear closer in appearance to a small waterfall instead.
+* `Ignore Solids` - Whether the waterfall should collide with solid objects, such as tiles.
+* `Depth` - The visual depth of the waterfall, higher values mean farther behind in the scene.<br>
+Note that this on its own will not affect the wavy displacement effect, unless used alongside a Displacement Depth Fixer.
+
+### More
+so much more still why  help
+
 ## Controllers
 Sorbet Helper contains a few various "controller" entities, which are typically invisible, uninteractable entities that have some sort of effect on the map, ranging from stuff like enabling visual effects to modifiying entity behavior.
 
@@ -5,7 +78,7 @@ Controllers may be either **per-room** or **global**.<br>
 Per-room controllers will only have an effect in the room they are placed in, while global controllers will have an effect over the entire map.
 
 Some controllers are **class name** controllers, which generally means that they have some sort of effect on entities with the specified C# class names.<br>
-Class name controllers all have a few common attributes, including:
+Class name controllers all have a few common variables, including:
 * `Class Names` - A comma seperated list of C# entity class names the controller should affect.
 * `Use Full Class Names` - Whether the controller should check for the fully qualified class names or just the name of the class
   (e.g, `Celeste.SummitCloud` vs `SummitCloud`).
