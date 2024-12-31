@@ -1,4 +1,5 @@
 # sorbet helper wiki - Controllers
+(finished)
 
 ### Table of Contents
 * [Controllers](https://github.com/earthwise01/SorbetHelper/wiki/Controllers#controllers)
@@ -10,18 +11,20 @@
 * [Stylegrounds Above HUD Controller](https://github.com/earthwise01/SorbetHelper/wiki/Controllers#stylegrounds-above-hud-controller)
 * [Winged Strawberry Direction Controller](https://github.com/earthwise01/SorbetHelper/wiki/Controllers#winged-strawberry-direction-controller)
 
+<br>
+
 > [!TIP]
 > make sure to also check the tooltips in Lönn!!
 
 # Controllers
-Sorbet Helper contains a few various "controller" entities, which are typically invisible, uninteractable entities that have some sort of effect on the map, ranging from stuff like enabling visual effects to modifiying entity behavior.
+Sorbet Helper contains a few various "controller" entities, which are typically invisible uncollidable entities that have some sort of effect like enabling visual effects or modifying game behavior, etc.
 
 Controllers may be either **per-room** or **global**.<br>
 Per-room controllers will only have an effect in the room they are placed in, while global controllers will have an effect over the entire map.
 
 Some controllers are **class name** controllers, which generally means that they have some sort of effect on entities with the specified C# class names.<br>
 Class name controllers all have a few common variables, including:
-* `Class Names` - A comma seperated list of C# entity class names the controller should affect.
+* `Class Names` - A comma separated list of C# entity class names the controller should affect.
 * `Use Full Class Names` - Whether the controller should check for the fully qualified class names or just the name of the class
   (e.g, `Celeste.SummitCloud` vs `SummitCloud`).
 * `Minimum Depth` - The minimum (closest to the camera) depth an entity can have while being affected by the controller. Allows restricting the controller to specific entities if you have multiple of the same type but with different depths.
@@ -50,9 +53,8 @@ Has the following variables:
 ## Light Cover Controller
 A **class name** controller which makes affected entities cover up any light touching them.
 
-Has the following variables:
+Has the following additional variable:
 * `Alpha` - How strong the light cover is.
-* See the above description of **class name** controllers.
 
 Also available in [Decal Registry](https://github.com/EverestAPI/Resources/wiki/Decal-Registry) form as the `<sorbetHelper_lightCover/>` attribute.
 
@@ -61,15 +63,14 @@ A **class name** controller which allows affected entities to be drawn as a styl
 
 Will not work correctly just on its own, but rather requires the map to have an `Entity As Styleground Renderer` styleground with a matching tag field.
 
-Has the following variables:
+Has the following additional variable:
 * `Tag` - The styleground tag used to match with an `Entity As Styleground Renderer` styleground.
-* See the above description of **class name** controllers.
 
 Also available in [Decal Registry](https://github.com/EverestAPI/Resources/wiki/Decal-Registry) form as the `<sorbetHelper_styleground rendererTag=""/>` attribute.<br>
 This still has the same requirement of a matching Entity As Styleground Renderer (though note that a controller isn't required when using the decal registry attribute).
 
-> [!TIP]
-> expect to potentially broken behavior sometimes, especially if you're using this with an entity with particularly complex rendering-<br>
+> [!NOTE]
+> expect to potentially encounter broken behavior sometimes, especially if you're using this with an entity with particularly complex rendering-<br>
 > this is likely not the fault of either me or whoever made the entity, but just a consequence of it (very reasonably) not expecting to be in these conditions, sorry!
 
 ## Styleground As Entity Controller
@@ -93,7 +94,7 @@ Has the following variable:
 The Lönn plugin also contains a rough tutorial on setting the controller up, with a few more miscellaneous details included.
 
 > [!NOTE]
-> somewhat unintuitively, stylegrounds above the hud cannot be affected by any colorgrades, due to the fact that the hud itself is not affected by colorgrades either.
+> minor but worth noting, stylegrounds above the hud will not be affected by any colorgrades, due to the fact that the hud itself is not affected by colorgrades either.
 
 ## Winged Strawberry Direction Controller
 A **per-room** controller which allows changing the direction winged strawberries fly.
