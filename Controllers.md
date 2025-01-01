@@ -56,7 +56,7 @@ A **class name** controller which makes affected entities cover up any light tou
 Has the following additional variable:
 * `Alpha` - How strong the light cover is.
 
-Also available in [Decal Registry](https://github.com/EverestAPI/Resources/wiki/Decal-Registry) form as the `<sorbetHelper_lightCover/>` attribute.
+Also available in [Decal Registry](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry#sorbethelper_lightcover) form as the `<sorbetHelper_lightCover/>` attribute.
 
 ## Entity As Styleground Controller
 A **class name** controller which allows affected entities to be drawn as a styleground layer.
@@ -66,7 +66,7 @@ Will not work correctly just on its own, but rather requires the map to have an 
 Has the following additional variable:
 * `Tag` - The styleground tag used to match with an `Entity As Styleground Renderer` styleground.
 
-Also available in [Decal Registry](https://github.com/EverestAPI/Resources/wiki/Decal-Registry) form as the `<sorbetHelper_styleground rendererTag=""/>` attribute.<br>
+Also available in [Decal Registry](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry#sorbethelper_styleground) form as the `<sorbetHelper_styleground rendererTag=""/>` attribute.<br>
 This still has the same requirement of a matching Entity As Styleground Renderer (though note that a controller isn't required when using the decal registry attribute).
 
 > [!NOTE]
