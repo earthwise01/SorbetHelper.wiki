@@ -1,5 +1,4 @@
 # sorbet helper wiki - Controllers
-(finished)
 
 ### Table of Contents
 * [Controllers](https://github.com/earthwise01/SorbetHelper/wiki/Controllers#controllers)
