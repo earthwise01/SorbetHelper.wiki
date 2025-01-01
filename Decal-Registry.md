@@ -1,7 +1,5 @@
 # sorbet helper wiki - Decal Registry
 
-complete?? maybe?
-
 ### Table of Contents
 * [<sorbetHelper_lightCover>](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry#sorbethelper-lightcover)
 * [<sorbetHelper_styleground>](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry#sorbethelper-styleground)
