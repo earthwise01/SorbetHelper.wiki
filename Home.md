@@ -1,12 +1,10 @@
-### sorbet helper wiki
-attempt at putting together some sort of rough documentation
+# sorbet helper wiki - Home
+an attempt at putting together some sort of rough documentation.<br>
+writing style and the ratio of detailed summaries to kinda just listing out the tooltips are maybee little inconsistent idk but, still good to have something more organized than an even messier readme/gb page
 
-**[controllers page](https://github.com/earthwise01/SorbetHelper/wiki/Controllers)**, mostly complete
 
-**[entities page](https://github.com/earthwise01/SorbetHelper/wiki/Entities)**, started but very wip
-
-**triggers page**, not started
-
-**effects page**, not started
-
-**decal registry** page, not started
+* **[entities page](https://github.com/earthwise01/SorbetHelper/wiki/Entities)**, started but very wip
+* **[controllers page](https://github.com/earthwise01/SorbetHelper/wiki/Controllers)**, pretty much complete
+* **[triggers page](https://github.com/earthwise01/SorbetHelper/wiki/Triggers)**, not started
+* **[effects page](https://github.com/earthwise01/SorbetHelper/wiki/Styleground-Effects)**, not started
+* **[decal registry](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry)** page, pretty much complete
