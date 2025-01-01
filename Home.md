@@ -6,5 +6,7 @@ writing style and the ratio of detailed summaries to kinda just listing out the 
 * **[entities page](https://github.com/earthwise01/SorbetHelper/wiki/Entities)**, started but very wip
 * **[controllers page](https://github.com/earthwise01/SorbetHelper/wiki/Controllers)**, pretty much complete
 * **[triggers page](https://github.com/earthwise01/SorbetHelper/wiki/Triggers)**, not started
-* **[effects page](https://github.com/earthwise01/SorbetHelper/wiki/Styleground-Effects)**, not started
+* **[styleground effects page](https://github.com/earthwise01/SorbetHelper/wiki/Styleground-Effects)**, not started
 * **[decal registry](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry)** page, pretty much complete
+
+mod download is on [gamebanana](https://gamebanana.com/mods/344736), for bugs/suggestions pls ping `@earthwise_` in the [celeste discord server](https://discord.com/invite/celeste), ty
