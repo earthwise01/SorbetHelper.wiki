@@ -1,6 +1,6 @@
 # sorbet helper wiki - Home
 an attempt at putting together some sort of rough documentation.<br>
-writing style and the ratio of detailed summaries to kinda just listing out the tooltips are maybee little inconsistent idk but, still good to have something more organized than an even messier readme/gb page
+writing style and the ratio of detailed high-level summaries to kinda just listing out the tooltips are maybee little inconsistent idk but, still good to have something more organized than an even messier readme/gb page
 
 
 * **[entities page](https://github.com/earthwise01/SorbetHelper/wiki/Entities)**, started but very wip
