@@ -1,16 +1,14 @@
 # sorbet helper wiki - Entities
 
-wip unfinished somewhat detailed documentation/summary of sorbet helper's entities
-
-this is so much workkkk ,,,
+wip, very unfinished   theres so many entitiesssss ,,,
 
 ### Table of Contents
 * [Strawberry (With Noded Return)](https://github.com/earthwise01/SorbetHelper/wiki/Entities#strawberry-with-noded-return)
 * [Custom/Rainbow Lightbeam](https://github.com/earthwise01/SorbetHelper/wiki/Entities#customrainbow-lightbeam)
 * [Resizable Waterfall](https://github.com/earthwise01/SorbetHelper/wiki/Entities#resizable-waterfall)
-* [Dash and Touch Gate Blocks](https://github.com/earthwise01/SorbetHelper/wiki/Entities#dash-and-touch-gate-blocks)
 * [Custom Falling Block](https://github.com/earthwise01/SorbetHelper/wiki/Entities#custom-falling-block)
 * [Dash Falling Block](https://github.com/earthwise01/SorbetHelper/wiki/Entities#dash-falling-block)
+* [Dash & Touch Gate Blocks](https://github.com/earthwise01/SorbetHelper/wiki/Entities#dash-and-touch-gate-blocks)
 * Crumble On Flag Block
 * Flag Toggled Killbox
 * Kill Zone
@@ -62,5 +60,30 @@ Has the following variables:
 * `Depth` - The visual depth of the waterfall, higher values mean farther behind in the scene.<br>
 (Note that this on its own will not affect the wavy displacement effect, unless used alongside a Displacement Depth Fixer.)
 
-### More
-so much more still why  help
+## Custom Falling Block
+
+## Dash Falling Block
+a falling block which falls when dashed into, instead of when grabbed or stood on.
+
+based of off custom falling blocks, so inherits all of its customization options.
+
+also includes options to make wavedashes on top of the block possible, make wallbounces more lenient, refill madeline's dash, and change direction depending on where it was hit.
+
+## Dash & Touch Gate Blocks
+
+## Crumble On Flag Block
+similar to a vanilla [Crumble Wall On Rumble](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation#crumble-wall-on-rumble) except it breaks when a flag is enabled and will also reappear if the flag is disabled again.
+
+has an optional toggle to reverse flag activation behavior.
+
+## Displacement Depth Fixer
+
+## Displacement Effect Blocker
+
+## Displacement Effect Area
+
+## Flag Toggled Killbox
+same as a vanilla 'killbox', but can be toggled via a flag
+
+## Kill Zone
+invisible barrier that kills madeline on contact, flag-toggleable
