@@ -61,13 +61,13 @@ also available in [Decal Registry](https://github.com/earthwise01/SorbetHelper/w
 ## Entity As Styleground Controller
 a **class name** controller which allows affected entities to be drawn as a styleground layer.
 
-will not work correctly just on its own, but rather requires the map to have an `Entity As Styleground Renderer` styleground with a matching tag field.
+will not work correctly just on its own, but rather requires the map to have an *[Entity As Styleground Renderer](https://github.com/earthwise01/SorbetHelper/wiki/Styleground-Effects#entity-as-styleground-renderer)* styleground with a matching tag field.
 
 has the following additional variable:
-* `Tag` - The styleground tag used to match with an `Entity As Styleground Renderer` styleground.
+* `Tag` - The styleground tag used to match with an *Entity As Styleground Renderer* styleground.
 
 also available in [Decal Registry](https://github.com/earthwise01/SorbetHelper/wiki/Decal-Registry#sorbethelper_styleground) form as the `<sorbetHelper_styleground rendererTag=""/>` attribute.<br>
-this still has the same requirement of a matching `Entity As Styleground Renderer` (though note that a controller isn't required when using the decal registry attribute).
+this still has the same requirement of a matching *Entity As Styleground Renderer* (though note that a controller isn't required when using the decal registry attribute).
 
 could be nice for making already kinda "styleground-like entities" (clouds, waterfalls, etc) actually look like and be one. can be particularly neat in high darkness/bloom contexts to help them blend in more, or just to be able to layer them between actual stylegrounds.
 
