@@ -61,13 +61,28 @@ Has the following variables:
 (Note that this on its own will not affect the wavy displacement effect, unless used alongside a Displacement Depth Fixer.)
 
 ## Custom Falling Block
+a highly customizable falling block
+
+`Speed`, `Acceleration`, `Initial Shake Time` (always happens), `Variable Shake Time` (only if the player stays on the block or triggered by a spring), are all adjustable.<br>
+the `Direction` the block will fall can be any of `Down`, `Up`, `Left`, or `Right`.<br>
+whether the block can be triggered by grabbing, the player in general, or static movers like springs can also all be toggled, along with whether the block should be able to break dash blocks.
+
+has 3 flag related variables, `Flag On Fall`, `Flag On Land`, and `Trigger Flag`. respectively, these are set when the block is triggered, set when the block lands on something, and causes the block to start falling.<br>
+these flags *will not* get reset automatically by the falling block, if you need this to happen for e.g. linking falling blocks together with flags, you can use a [Set Flag On Spawn Controller](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities#set-flag-on-spawn-controller) from [Maddie's Helping Hand](https://gamebanana.com/mods/53687).<br>
+(however, this also means that by setting the `Trigger Flag` to true at some point and then *not* resetting it, these can also easily work as auto-falling-blocks)
+
+by enabling the `Chrono Helper Gravity` checkbox, the block will respect the state of gravity falling block switches from [Chrono Helper](https://gamebanana.com/mods/351933) and flip their falling direction accordingly.
+> [!NOTE] 
+> due to minor implementation differences, by default these blocks have a very short delay before falling again if gravity is changed after they have landed compared to Chrono Helper's blocks. if needed for parity this can be disabled by setting the session flag `SorbetHelper_CorrectChronoHelperParity`.
+
+sfx and depth can also be customized.
 
 ## Dash Falling Block
 a falling block which falls when dashed into, instead of when grabbed or stood on.
 
 based of off custom falling blocks, so inherits all of its customization options.
 
-also includes options to make wavedashes on top of the block possible, make wallbounces more lenient, refill madeline's dash, and change direction depending on where it was hit.
+also includes options to make wavedashes on top of the block possible, make wallbounces more lenient, refill madeline's dash, and change the fall direction based on where it was hit.
 
 ## Dash & Touch Gate Blocks
 
