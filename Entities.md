@@ -72,7 +72,7 @@ has 3 flag related variables, `Flag On Fall`, `Flag On Land`, and `Trigger Flag`
 these flags *will not* get reset automatically by the falling block, if you need this to happen for e.g. linking falling blocks together with flags, you can use a [Set Flag On Spawn Controller](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities#set-flag-on-spawn-controller) from [Maddie's Helping Hand](https://gamebanana.com/mods/53687).<br>
 (however, this also means that by setting the `Trigger Flag` to true at some point and then *not* resetting it, these can also easily work as auto-falling-blocks)
 
-by enabling the `Chrono Helper Gravity` checkbox, the block will respect the state of gravity falling block switches from [Chrono Helper](https://gamebanana.com/mods/351933) and flip their falling direction accordingly.
+by enabling the `Chrono Helper Gravity` checkbox, the block will respect the state of gravity falling block switches from [Chrono Helper](https://gamebanana.com/mods/351933) and flip its falling direction accordingly.
 > [!NOTE] 
 > due to minor implementation differences, by default these blocks have a very short delay before falling again if gravity is changed after they have landed compared to Chrono Helper's blocks. if needed for parity this can be disabled by setting the session flag `SorbetHelper_CorrectChronoHelperParity`.
 
