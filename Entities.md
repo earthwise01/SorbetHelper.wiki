@@ -8,13 +8,14 @@ wip, very unfinished   theres so many entitiesssss ,,,
 * [Resizable Waterfall](https://github.com/earthwise01/SorbetHelper/wiki/Entities#resizable-waterfall)
 * [Custom Falling Block](https://github.com/earthwise01/SorbetHelper/wiki/Entities#custom-falling-block)
 * [Dash Falling Block](https://github.com/earthwise01/SorbetHelper/wiki/Entities#dash-falling-block)
-* [Dash & Touch Gate Blocks](https://github.com/earthwise01/SorbetHelper/wiki/Entities#dash-and-touch-gate-blocks)
-* Crumble On Flag Block
-* Flag Toggled Killbox
-* Kill Zone
-* Displacement Depth Fixer
-* Displacement Effect Blocker
-* Displacement Effect Area
+* [Dash & Touch Gate Blocks](https://github.com/earthwise01/SorbetHelper/wiki/Entities#dash--touch-gate-blocks)
+* [Crumble On Flag Block](https://github.com/earthwise01/SorbetHelper/wiki/Entities#crumble-on-flag-block)
+* [Displacement Depth Fixer](https://github.com/earthwise01/SorbetHelper/wiki/Entities#displacement-depth-fixer)
+* [Displacement Effect Blocker](https://github.com/earthwise01/SorbetHelper/wiki/Entities#displacement-effect-blocker)
+* [Displacement Effect Area
+](https://github.com/earthwise01/SorbetHelper/wiki/Entities#displacement-effect-area)
+* [Flag Toggled Killbox](https://github.com/earthwise01/SorbetHelper/wiki/Entities#flag-toggled-killbox)
+* [Kill Zone](https://github.com/earthwise01/SorbetHelper/wiki/Entities#kill-zone)
 
 > [!TIP]
 > make sure to also check the tooltips in Lönn!
