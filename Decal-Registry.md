@@ -38,7 +38,7 @@ also available in controller form as the [Light Cover Controller](https://github
 allows decals to be drawn as part of a styleground layer!
 
 has the following variables:
-* **(required)** `rendererTag(string)` - a styleground tag used to match with an Entity As Styleground Renderer styleground in the map.
+* **(required)** `rendererTag(string)` - a styleground tag used to match with an *[Entity As Styleground Renderer](https://github.com/earthwise01/SorbetHelper/wiki/Styleground-Effects#entity-as-styleground-renderer)* styleground in the map.
 * `maximumDepth(int)` - the maximum (farthest from the camera) depth a decal can have while being affected. defaults to uncapped.
 * `minimumDepth(int)` - the minimum (closest to the camera) depth a decal can have while being affected. defaults to uncapped.
 > [!NOTE]
