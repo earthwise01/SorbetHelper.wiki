@@ -9,7 +9,7 @@ complete?? maybe?
 > [!NOTE]
 > see the everest wiki page for the [Decal Registry](https://github.com/EverestAPI/Resources/wiki/Decal-Registry) if you're unfamiliar!
 
-## <sorbetHelper_lightCover>
+## `<sorbetHelper_lightCover>`
 makes decals block/cover up any light touching them
 
 has the following variables:
@@ -34,7 +34,7 @@ also available in controller form as the [Light Cover Controller](https://github
 > while kinda similar in theory, this is different from the everest built-in `<lightOcclude>` attribute<br>
 > instead of defining an arbitrary rectangle that light cannot enter, this exactly covers the decal's sprite, and only "covers up" the light while still letting it pass by
 
-## <sorbetHelper_styleground>
+## `<sorbetHelper_styleground>`
 allows decals to be drawn as part of a styleground layer!
 
 has the following variables:
