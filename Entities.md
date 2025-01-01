@@ -64,7 +64,7 @@ Has the following variables:
 ## Custom Falling Block
 a highly customizable falling block
 
-`Speed`, `Acceleration`, `Initial Shake Time` (always happens), `Variable Shake Time` (only if the player stays on the block or triggered by a spring), are all adjustable.<br>
+`Max Speed`, `Acceleration`, `Initial Shake Time` (always happens), `Variable Shake Time` (only if the player stays on the block or triggered by a spring), are all adjustable.<br>
 the `Direction` the block will fall can be any of `Down`, `Up`, `Left`, or `Right`.<br>
 whether the block can be triggered by grabbing, the player in general, or static movers like springs can also all be toggled, along with whether the block should be able to break dash blocks.
 
